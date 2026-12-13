@@ -83,7 +83,7 @@ The `tools/` folder has the Python scripts that build all three patches from a R
 
 ## Credits
 
-- **NeonStreetlight**: English script, design, hardware testing
+- **NeonParallax**: English script, design, hardware testing
 - Made with the help of **Claude** (Anthropic): literal translation drafts, ROM hacking, test tools
 
 *Double Dragon III: The Rosetta Stone* is © Technos Japan / Arc System Works. This project distributes patches only.
