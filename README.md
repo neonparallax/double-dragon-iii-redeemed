@@ -54,12 +54,12 @@ The menus, mission titles and weapon names were already in English in the Japane
 
 ## Redeemed
 
-*A small fix, not an overhaul.* Double Dragon III is the hardest of the NES trilogy for reasons that have nothing to do with the fighting: you get no continues until Mission 4, then exactly one for the rest of the game, and that one sends you back to the very start of the mission. Double Dragon I and II let you recover from a mistake; III doesn't. Redeemed makes a loss cost what it costs in the rest of the series and changes nothing else.
+*A small fix, not an overhaul.* In the original Double Dragon III, there are no continues until Mission 4, and then exactly one for the rest of the game. Using it restarts the mission from the very beginning. Redeemed changes that and nothing else: enemies, damage, bosses, pits and levels are untouched.
 
-- **Checkpoints.** Each mission has one, at the building entrance (Mission 5: the pyramid). Use a continue after reaching it and you restart there instead of at the mission start.
+- **Checkpoints.** Each mission has one, at the building entrance (Mission 5: the pyramid). After a continue is used, play restarts at the checkpoint instead of the mission start.
 - **Continues.** 1 continue from the start of the game, usable in any mission (the original has none until Mission 4). Reaching Mission 4 still gives the original's continue on top, for at most 2.
-- Every continue brings back all the fighters you've recruited, at full health with full weapons, as the original's continue does.
-- **Continue counter:** the continue screen shows how many you have ("CONTINUE 2", "CONTINUE 1"). With none left, it's game over, as in the original.
+- Every continue brings back all recruited fighters, at full health with full weapons, as the original's continue does.
+- **Continue counter:** the continue screen shows how many remain ("CONTINUE 2", "CONTINUE 1"). With none left, it is game over, as in the original.
 
 Enemies, damage, bosses, pits and levels are untouched. Redeemed includes the English Translation.
 
@@ -73,17 +73,13 @@ Falling into a pit or onto spikes costs 12 health and the same fighter drops bac
 - The font page in CHR keeps the original glyphs; lowercase and the raised capitals, digits and punctuation use the kana tiles the translation no longer needs.
 - Dialogue text lives in its own bank, with a 28 × 4 line pointer table; story screens are re-encoded into banks 18–19.
 
-## Testing
-
-- Every dialogue box, both openings (1P and 2P) and all four ending cases (1P, 2P, 2P with either brother fallen) checked in an emulator.
-- Redeemed, checked in an emulator during development: checkpoints in every mission, story progress after a checkpoint restart, the continue count, and Pit Damage (the same fighter returns 12 lower per fall).
-- Real hardware: full play-through on an Analogue NT Mini Noir.
+## Build
 
 The `tools/` folder has the Python scripts that build all three patches from a ROM you supply (`python3 release.py 1.0 --rom "Double Dragon III - The Rosetta Stone (Japan).nes"`). It reproduces the release byte for byte. No ROM is included.
 
 ## Credits
 
-- **NeonParallax**: English script, design, hardware testing
+- **Neon Parallax**: English script, design, hardware testing
 - Made with the help of **Claude** (Anthropic): literal translation drafts, ROM hacking, test tools
 
 *Double Dragon III: The Rosetta Stone* is © Technos Japan / Arc System Works. This project distributes patches only.
